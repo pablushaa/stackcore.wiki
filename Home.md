@@ -15,3 +15,4 @@
 
 ## 🖇️ Полезные ссылки
 * [Библия](https://azbyka.ru/biblia/)
+* [Опкоды](https://github.com/pablushaa/stackcore/wiki/%D0%9E%D0%BF%D0%BA%D0%BE%D0%B4%D1%8B)
